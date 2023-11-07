@@ -1,0 +1,13 @@
+Source: fluent-icon-theme
+Section: x11
+Priority: optional
+Maintainer: Gooroom Maintainers <gooroom@gooroom.kr>
+Build-Depends: debhelper-compat (= 13),
+               gtk-update-icon-cache
+Standards-Version: 4.6.2
+Homepage: https://github.com/vinceliuice/Fluent-icon-theme
+
+Package: fluent-icon-theme
+Architecture: all
+Depends: ${misc:Depends}
+Description: Fluent icon theme for linux desktops
