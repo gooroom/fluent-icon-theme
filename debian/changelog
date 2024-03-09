@@ -1,3 +1,10 @@
+fluent-icon-theme (1.0.0+grm4u1) unstable; urgency=medium
+
+  [ cjheo ]
+  * [5ec43d6e] Only install Fluent, Fluent-dark, Fluent-light icons
+
+ -- Gooroom Autobuilder <jenkins@gooroom.kr>  Sat, 09 Mar 2024 18:24:26 +0900
+
 fluent-icon-theme (0.1.0) unstable; urgency=medium
 
   * Initial release.
