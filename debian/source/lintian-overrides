@@ -1,0 +1,4 @@
+fluent-icon-theme source: no-nmu-in-changelog
+fluent-icon-theme source: source-nmu-has-incorrect-version-number
+fluent-icon-theme source: latest-debian-changelog-entry-without-new-date
+fluent-icon-theme source: unknown-field Original-Maintainer
